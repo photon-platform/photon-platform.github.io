@@ -1,5 +1,5 @@
 #  from ablog.conf import *
-from photon_platform.sphinxilator.global_conf import *
+from photon_platform.publish.global_conf import *
 
 version = ""
 
@@ -10,3 +10,5 @@ repo = "photon-platform.github.io"
 repo_name = "photon-platform.github.io"
 
 setup_globals(org, org_name, repo, repo_name)
+
+html_title = "PHOTON platform"
