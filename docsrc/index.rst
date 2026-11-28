@@ -20,7 +20,6 @@ recent logs
    demos/index.rst
    modules/index.rst
    logs.rst
-   refs/index.rst
    glossary.rst
    connect.rst
    todos.rst
