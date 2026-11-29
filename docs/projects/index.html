@@ -6,16 +6,34 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projects &mdash; PHOTON platform</title>
+
+  <title>Projects — PHOTON platform • PHOTON</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://photon-platform.github.io/photon-platform.github.io/projects/" />
+  <meta name="description" content="Live federated directory of PHOTON Platform tools, publishing engines, and archival hypertext editions." />
+  <meta property="og:site_name" content="PHOTON" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Projects — PHOTON platform • PHOTON" />
+  <meta property="og:description" content="Live federated directory of PHOTON Platform tools, publishing engines, and archival hypertext editions." />
+  <meta property="og:url" content="https://photon-platform.github.io/photon-platform.github.io/projects/" />
+  <meta property="og:image" content="https://photon-platform.github.io/photon-platform.github.io/_static/social/banner.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="PHOTON platform — PHOTON" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Projects — PHOTON platform • PHOTON" />
+  <meta name="twitter:description" content="Live federated directory of PHOTON Platform tools, publishing engines, and archival hypertext editions." />
+  <meta name="twitter:image" content="https://photon-platform.github.io/photon-platform.github.io/_static/social/banner.png" />
+  <meta name="twitter:image:alt" content="PHOTON platform — PHOTON" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=c5e95cff" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=74ac3328" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" />
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+  <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../_static/favicon.ico" />
 </head>
@@ -23,19 +41,22 @@
 <body class="book-theme-classical-serif">
   <header>
     <div class="logo">
-      <a href="../index.html">
-        <img src="../_static/logo.png" class="logo" alt="Logo"/>
+      <a href="../index.html" title="Home">
+        <img src="../_static/logo.png" class="logo" alt="PHOTON photon-platform"/>
+        <div class="org-repo">
+          <span class="org">PHOTON</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">photon-platform</span>
+        </div>
       </a>
-      <div class="org-repo">
-        <span class="org">photon-platform</span>
-        •
-        <span class="repo">photon-platform.github.io</span>
-      </div>
     </div>
     <nav aria-label="Header">
       <input type="checkbox" id="nav-Header-toggle" >
       <label for="nav-Header-toggle" >Header</label>
       <ul>
+        <li>
+          <a href="#" class="is-active" aria-selected="true" aria-current="page">Projects</a>
+        </li>
       </ul>
     </nav>
     <div class="motto"></div>
@@ -44,49 +65,301 @@
     <article class="book-layout book-reading-pane">
       <header class="book-header">
         <div class="book-header-bar">
-          <div class="book-header-identity">
-            <a class="book-portal-link" href="../index.html" title="Return to Project Portal">&larr; photon-platform.github.io</a>
-            <span class="book-header-sep">/</span>
-            <a class="book-title-link" href="../index.html">photon-platform • photon-platform.github.io</a>
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <span class="book-crumb-current is-section-root" aria-current="page">Projects</span>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../about.html" title="about">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="photon.html" title=".photon"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </header>
       <div class="content body book-content" role="main">
         <section class="level-1" id="projects">
         <h1>Projects<a class="headerlink" href="#projects" title="Link to this heading">¶</a></h1>
-        <p>The PHOTON platform is organized around numerous repositories that contain the
-        code, configurations and documentation for the system.</p>
-        <nav class="contents local" id="contents">
-        <ul class="simple">
-        <li><p><a class="reference internal" href="#photon" id="id1">.photon</a></p></li>
-        <li><p><a class="reference internal" href="#vim" id="id2">.vim</a></p></li>
-        <li><p><a class="reference internal" href="#logger" id="id3">logger</a></p></li>
+        <div class="card-summary docutils container">
+        <p>The PHOTON Platform is organized around modular Python repositories for gathering,
+        processing, and publishing information. Cards below are pulled live from each
+        repository’s <code class="docutils literal notranslate"><span class="pre">cards.json</span></code> via Intersphinx.</p>
+        </div>
+        <section class="level-2" id="platform-tools-archival-editions">
+        <h2>Platform Tools &amp; Archival Editions<a class="headerlink" href="#platform-tools-archival-editions" title="Link to this heading">¶</a></h2>
+        <section class="directory-section collection-directory  ">
+          <div class="collection-directory-controls" hidden>
+            <div class="collection-directory-row">
+              <input type="search" class="collection-directory-search" placeholder="Search records..." aria-label="Search records" />
+              <select class="collection-directory-sort" aria-label="Sort records"></select>
+              <span class="collection-directory-count"></span>
+            </div>
+            <div class="collection-directory-filters"></div>
+          </div>
+          <div class="collection layout-cards collection-directory-grid">
+        <article class="card excerpt collection-directory-card"
+                 data-card-id="engelbart:index"
+                 data-card-type="project"
+                 data-title="Douglas C. Engelbart"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Douglas C. Engelbart In October 1962, Douglas C. Engelbart (1925–2013) published Augmenting Human Intellect: A Conceptual Framework (Stanford Research Institute Summary Report AFOSR-3223, cataloged in NLS as (AUGMENT,3906,)). Rather than framing computing as…">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="https://photon-platform.github.io/engelbart/" target="_blank" rel="noopener" aria-label="Douglas C. Engelbart H-LAM/T Augmentation &amp; Bootstrapping System">
+                <img src="https://photon-platform.github.io/engelbart/_static/hero_hlamt.svg" alt="Douglas C. Engelbart H-LAM/T Augmentation &amp; Bootstrapping System" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <span class="card-medallion card-medallion--header" title="PHOTON • engelbart">
+                  <img src="https://photon-platform.github.io/engelbart/_static/logo.png" alt="" loading="lazy" decoding="async" />
+                </span>
+                <div class="card-header-text">
+                  <div class="card-kicker">
+                    <span class="card-kicker-org">PHOTON • engelbart</span>
+                    <span class="card-type-badge">project</span>
+                  </div>
+                  <h2 class="card-title"><a href="https://photon-platform.github.io/engelbart/" target="_blank" rel="noopener">Douglas C. Engelbart</a></h2>
+                </div>
+              </header>
+              <div class="card-meta collection-directory-meta">
+              </div>
+              <div class="card-body collection-directory-excerpt">
+                <p>In October 1962, Douglas C. Engelbart (1925–2013) published Augmenting Human Intellect: A Conceptual Framework (Stanford Research Institute Summary Report AFOSR-3223, cataloged in NLS as (AUGMENT,3906,)). Rather than framing computing as…</p>
+              </div>
+              <nav class="excerpt-tracks collection-directory-links" aria-label="Record links">
+                <a class="excerpt-track-link" href="https://photon-platform.github.io/engelbart/" target="_blank" rel="noopener">Open Site &rarr;</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="https://photon-platform.github.io/engelbart/" target="_blank" rel="noopener">Canonical Record</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="https://github.com/photon-platform/engelbart" target="_blank" rel="noopener">GitHub</a>
+              </nav>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt collection-directory-card"
+                 data-card-id="clerk:index"
+                 data-card-type="project"
+                 data-title="PHOTON • clerk"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="PHOTON • clerk the ultimate assistant">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <span class="card-medallion card-medallion--header" title="PHOTON • clerk">
+                  <img src="https://photon-platform.github.io/clerk/_static/logo.png" alt="" loading="lazy" decoding="async" />
+                </span>
+                <div class="card-header-text">
+                  <div class="card-kicker">
+                    <span class="card-kicker-org">PHOTON • clerk</span>
+                    <span class="card-type-badge">project</span>
+                  </div>
+                  <h2 class="card-title"><a href="https://photon-platform.github.io/clerk/" target="_blank" rel="noopener">PHOTON • clerk</a></h2>
+                </div>
+              </header>
+              <div class="card-meta collection-directory-meta">
+              </div>
+              <div class="card-body collection-directory-excerpt">
+                <p>the ultimate assistant</p>
+              </div>
+              <nav class="excerpt-tracks collection-directory-links" aria-label="Record links">
+                <a class="excerpt-track-link" href="https://photon-platform.github.io/clerk/" target="_blank" rel="noopener">Open Site &rarr;</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="https://photon-platform.github.io/clerk/" target="_blank" rel="noopener">Canonical Record</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="https://github.com/photon-platform/clerk" target="_blank" rel="noopener">GitHub</a>
+              </nav>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt collection-directory-card"
+                 data-card-id="publish:index"
+                 data-card-type="project"
+                 data-title="PHOTON • publish"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="PHOTON • publish Unified Sphinx publishing engine, Book Codex reader, and interactive geometry/apparatus toolkit for the PHOTON and GEOMETOR ecosystems.">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="https://photon-platform.github.io/publish/" target="_blank" rel="noopener" aria-label="PHOTON • publish">
+                <img src="https://photon-platform.github.io/publish/_static/logo_300w_d79e16c5.webp" alt="PHOTON • publish" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <span class="card-medallion card-medallion--header" title="PHOTON • publish">
+                  <img src="https://photon-platform.github.io/publish/_static/logo.png" alt="" loading="lazy" decoding="async" />
+                </span>
+                <div class="card-header-text">
+                  <div class="card-kicker">
+                    <span class="card-kicker-org">PHOTON • publish</span>
+                    <span class="card-type-badge">project</span>
+                  </div>
+                  <h2 class="card-title"><a href="https://photon-platform.github.io/publish/" target="_blank" rel="noopener">PHOTON • publish</a></h2>
+                </div>
+              </header>
+              <div class="card-meta collection-directory-meta">
+              </div>
+              <div class="card-body collection-directory-excerpt">
+                <p>Unified Sphinx publishing engine, Book Codex reader, and interactive geometry/apparatus toolkit for the PHOTON and GEOMETOR ecosystems.</p>
+              </div>
+              <nav class="excerpt-tracks collection-directory-links" aria-label="Record links">
+                <a class="excerpt-track-link" href="https://photon-platform.github.io/publish/" target="_blank" rel="noopener">Open Site &rarr;</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="https://photon-platform.github.io/publish/" target="_blank" rel="noopener">Canonical Record</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="https://github.com/photon-platform/publish" target="_blank" rel="noopener">GitHub</a>
+              </nav>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt collection-directory-card"
+                 data-card-id="nelson:index"
+                 data-card-type="project"
+                 data-title="Theodor Holm Nelson"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Theodor Holm Nelson “Everything is deeply intertwingled. In an important sense there are no ‘subjects’ at all; there is only all knowledge, since the cross-connections among the myriad topics of this world simply cannot be divided up neatly.” — Theodor Holm…">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="https://photon-platform.github.io/nelson/" target="_blank" rel="noopener" aria-label="Theodor Holm Nelson Xanalogical Hypergraph &amp; Two-Way Links">
+                <img src="https://photon-platform.github.io/nelson/_static/hero_hypergraph.svg" alt="Theodor Holm Nelson Xanalogical Hypergraph &amp; Two-Way Links" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <span class="card-medallion card-medallion--header" title="PHOTON • nelson">
+                  <img src="https://photon-platform.github.io/nelson/_static/logo.png" alt="" loading="lazy" decoding="async" />
+                </span>
+                <div class="card-header-text">
+                  <div class="card-kicker">
+                    <span class="card-kicker-org">PHOTON • nelson</span>
+                    <span class="card-type-badge">project</span>
+                  </div>
+                  <h2 class="card-title"><a href="https://photon-platform.github.io/nelson/" target="_blank" rel="noopener">Theodor Holm Nelson</a></h2>
+                </div>
+              </header>
+              <div class="card-meta collection-directory-meta">
+              </div>
+              <div class="card-body collection-directory-excerpt">
+                <p>“Everything is deeply intertwingled. In an important sense there are no ‘subjects’ at all; there is only all knowledge, since the cross-connections among the myriad topics of this world simply cannot be divided up neatly.” — Theodor Holm…</p>
+              </div>
+              <nav class="excerpt-tracks collection-directory-links" aria-label="Record links">
+                <a class="excerpt-track-link" href="https://photon-platform.github.io/nelson/" target="_blank" rel="noopener">Open Site &rarr;</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="https://photon-platform.github.io/nelson/" target="_blank" rel="noopener">Canonical Record</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="https://github.com/photon-platform/nelson" target="_blank" rel="noopener">GitHub</a>
+              </nav>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt collection-directory-card"
+                 data-card-id="capture:index"
+                 data-card-type="project"
+                 data-title="capture"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="capture capture and process media">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <span class="card-medallion card-medallion--header" title="PHOTON • capture">
+                  <img src="https://photon-platform.github.io/capture/_static/logo.png" alt="" loading="lazy" decoding="async" />
+                </span>
+                <div class="card-header-text">
+                  <div class="card-kicker">
+                    <span class="card-kicker-org">PHOTON • capture</span>
+                    <span class="card-type-badge">project</span>
+                  </div>
+                  <h2 class="card-title"><a href="https://photon-platform.github.io/capture/" target="_blank" rel="noopener">capture</a></h2>
+                </div>
+              </header>
+              <div class="card-meta collection-directory-meta">
+              </div>
+              <div class="card-body collection-directory-excerpt">
+                <p>capture and process media</p>
+              </div>
+              <nav class="excerpt-tracks collection-directory-links" aria-label="Record links">
+                <a class="excerpt-track-link" href="https://photon-platform.github.io/capture/" target="_blank" rel="noopener">Open Site &rarr;</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="https://photon-platform.github.io/capture/" target="_blank" rel="noopener">Canonical Record</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="https://github.com/photon-platform/capture" target="_blank" rel="noopener">GitHub</a>
+              </nav>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt collection-directory-card"
+                 data-card-id="formulator:index"
+                 data-card-type="project"
+                 data-title="formulator"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-languages=""
+                 data-era=""
+                 data-search="formulator tools for creating, managing, and deploying complex Sphinx generated content">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <span class="card-medallion card-medallion--header" title="PHOTON • formulator">
+                  <img src="https://photon-platform.github.io/formulator/_static/logo.png" alt="" loading="lazy" decoding="async" />
+                </span>
+                <div class="card-header-text">
+                  <div class="card-kicker">
+                    <span class="card-kicker-org">PHOTON • formulator</span>
+                    <span class="card-type-badge">project</span>
+                  </div>
+                  <h2 class="card-title"><a href="https://photon-platform.github.io/formulator/" target="_blank" rel="noopener">formulator</a></h2>
+                </div>
+              </header>
+              <div class="card-meta collection-directory-meta">
+              </div>
+              <div class="card-body collection-directory-excerpt">
+                <p>tools for creating, managing, and deploying complex Sphinx generated content</p>
+              </div>
+              <nav class="excerpt-tracks collection-directory-links" aria-label="Record links">
+                <a class="excerpt-track-link" href="https://photon-platform.github.io/formulator/" target="_blank" rel="noopener">Open Site &rarr;</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="https://photon-platform.github.io/formulator/" target="_blank" rel="noopener">Canonical Record</a>
+                <span class="excerpt-track-sep">&middot;</span>
+                <a class="excerpt-track-link" href="https://github.com/photon-platform/formulator" target="_blank" rel="noopener">GitHub</a>
+              </nav>
+            </section>
+          </div>
+        </article>
+          </div>
+        </section></section>
+        <section class="level-2" id="legacy-notes">
+        <h2>Legacy Notes<a class="headerlink" href="#legacy-notes" title="Link to this heading">¶</a></h2>
+        <div class="toctree-wrapper compound">
+        <ul>
+        <li class="toctree-l1"><a class="reference internal" href="photon.html">.photon</a></li>
+        <li class="toctree-l1"><a class="reference internal" href="vim.html">.vim</a></li>
+        <li class="toctree-l1"><a class="reference internal" href="logger.html">logger</a></li>
         </ul>
-        </nav>
-        <section class="level-2" id="photon">
-        <h2>.photon<a class="headerlink" href="#photon" title="Link to this heading">¶</a></h2>
-        <p>Tools, dot files,  and configurations for the PHOTON platform.</p>
-        <ul class="simple">
-        <li><p>docs: <a class="reference external" href="https://photon-platform.github.io/.photon">https://photon-platform.github.io/.photon</a></p></li>
-        <li><p>source: <a class="reference external" href="https://github.com/photon-platform/.photon">https://github.com/photon-platform/.photon</a></p></li>
-        </ul>
-        </section>
-        <section class="level-2" id="vim">
-        <h2>.vim<a class="headerlink" href="#vim" title="Link to this heading">¶</a></h2>
-        <p>Configurations and plugins for the Vim text editor.</p>
-        <ul class="simple">
-        <li><p>docs: <a class="reference external" href="https://photon-platform.github.io/vim">https://photon-platform.github.io/vim</a></p></li>
-        <li><p>source: <a class="reference external" href="https://github.com/photon-platform/vim">https://github.com/photon-platform/vim</a></p></li>
-        </ul>
-        </section>
-        <section class="level-2" id="logger">
-        <h2>logger<a class="headerlink" href="#logger" title="Link to this heading">¶</a></h2>
-        <p>Tools to create and manage log entries in the reST format, specifically for the ABlog utility for Sphinx.</p>
-        <p>The app is built in Python using the new Textual UI library.</p>
-        <ul class="simple">
-        <li><p>docs: <a class="reference external" href="https://photon-platform.github.io/photon-logger">https://photon-platform.github.io/photon-logger</a></p></li>
-        <li><p>source: <a class="reference external" href="https://github.com/photon-platform/photon-logger">https://github.com/photon-platform/photon-logger</a></p></li>
-        </ul>
+        </div>
         </section>
         </section>
 
@@ -95,11 +368,13 @@
         <div class="book-footer-ornament">&#10086;</div>
         <div class="book-footer-nav">
           <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../about.html" title="about">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <a class="book-toc-link" href="../index.html">photon-platform • photon-platform.github.io</a>
+            <a class="book-toc-link" href="../index.html">PHOTON platform</a>
           </div>
           <div class="book-nav-next">
+            <a class="book-nav-btn" href="photon.html" title=".photon"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </footer>
@@ -138,10 +413,16 @@
     </aside>
   </div>
   <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="https://github.com/photon-platform/photon-platform.github.io" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/photon-platform/photon-platform.github.io/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
     <hr />
     <div role="contentinfo">
       <p>
-        &copy; Copyright 2026, photon-platform.
+        &copy; Copyright 2026, PHOTON.
       </p>
     </div>
   </footer>
@@ -151,8 +432,11 @@
   <script src="../_static/documentation_options.js?v=5929fcd5"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
-  <script src="../_static/js/collection_controls.js?v=b6b5297a"></script>
-  <script src="../_static/js/geometor_interactive.js?v=b2892320"></script>
+  <script src="../_static/js/collection_controls.js?v=35d67a15"></script>
+  <script src="../_static/js/collection_directory.js?v=0928c9d3"></script>
+  <script src="../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script src="../_static/js/search_highlight.js"></script>
 
 </body>

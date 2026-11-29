@@ -1,0 +1,214 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "photon-platform",
+    "org_name": "PHOTON",
+    "repo": "photon-platform.github.io",
+    "repo_name": "photon-platform",
+    "title": "PHOTON platform",
+    "base_url": "https://photon-platform.github.io/photon-platform.github.io",
+    "github_url": "https://github.com/photon-platform/photon-platform.github.io",
+    "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png"
+  },
+  "cards": {
+    "about": {
+      "id": "about",
+      "docname": "about",
+      "type": "article",
+      "title": "about",
+      "url": "https://photon-platform.github.io/photon-platform.github.io/about.html",
+      "description": "I have always been deeply interested in architecture and have had the privilege of practicing it in many different domains.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png",
+      "image_alt": "about",
+      "labels": [
+        "about"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "<no title>",
+      "url": "https://photon-platform.github.io/photon-platform.github.io/changelog.html",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png",
+      "image_alt": "<no title>"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "article",
+      "title": "connect",
+      "url": "https://photon-platform.github.io/photon-platform.github.io/connect.html",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png",
+      "image_alt": "connect"
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "demo",
+      "url": "https://photon-platform.github.io/photon-platform.github.io/demos/demo.html",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png",
+      "image_alt": "demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "demos",
+      "url": "https://photon-platform.github.io/photon-platform.github.io/demos/",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png",
+      "image_alt": "demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "glossary",
+      "url": "https://photon-platform.github.io/photon-platform.github.io/glossary.html",
+      "description": "an example of how to structure a glossary item",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png",
+      "image_alt": "glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "PHOTON platform",
+      "url": "https://photon-platform.github.io/photon-platform.github.io/",
+      "description": "tools for creating, managing, and deploying complex Sphinx generated content",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png",
+      "image_alt": "PHOTON platform"
+    },
+    "intro": {
+      "id": "intro",
+      "docname": "intro",
+      "type": "article",
+      "title": "<no title>",
+      "url": "https://photon-platform.github.io/photon-platform.github.io/intro.html",
+      "description": "tools for creating, managing, and deploying complex Sphinx generated content",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png",
+      "image_alt": "<no title>"
+    },
+    "log/22.348-063118": {
+      "id": "log/22.348-063118",
+      "docname": "log/22.348-063118",
+      "type": "log",
+      "title": "Welcome to the PHOTON platform",
+      "url": "https://photon-platform.github.io/photon-platform.github.io/log/22.348-063118.html",
+      "description": "this is the first log entry for photon-platform.github.io",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png",
+      "image_alt": "Welcome to the PHOTON platform",
+      "facets": {
+        "date": "22.348-063118"
+      }
+    },
+    "logs": {
+      "id": "logs",
+      "docname": "logs",
+      "type": "article",
+      "title": "logs",
+      "url": "https://photon-platform.github.io/photon-platform.github.io/logs.html",
+      "description": "blog-tags blog-categories blog-drafts blog-archives blog-posts blog-feed",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png",
+      "image_alt": "logs"
+    },
+    "mission/index": {
+      "id": "mission/index",
+      "docname": "mission/index",
+      "type": "article",
+      "title": "mission",
+      "url": "https://photon-platform.github.io/photon-platform.github.io/mission/",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png",
+      "image_alt": "mission"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "modules",
+      "url": "https://photon-platform.github.io/photon-platform.github.io/modules/",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png",
+      "image_alt": "modules"
+    },
+    "projects/index": {
+      "id": "projects/index",
+      "docname": "projects/index",
+      "type": "article",
+      "title": "Projects",
+      "url": "https://photon-platform.github.io/photon-platform.github.io/projects/",
+      "description": "Live federated directory of PHOTON Platform tools, publishing engines, and archival hypertext editions.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png",
+      "image_alt": "Projects"
+    },
+    "projects/logger": {
+      "id": "projects/logger",
+      "docname": "projects/logger",
+      "type": "article",
+      "title": "logger",
+      "url": "https://photon-platform.github.io/photon-platform.github.io/projects/logger.html",
+      "description": "Tools to create and manage log entries in the reST format, specifically for the ABlog utility for Sphinx.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png",
+      "image_alt": "logger"
+    },
+    "projects/photon": {
+      "id": "projects/photon",
+      "docname": "projects/photon",
+      "type": "article",
+      "title": ".photon",
+      "url": "https://photon-platform.github.io/photon-platform.github.io/projects/photon.html",
+      "description": "Tools, dot files, and configurations for the PHOTON platform.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png",
+      "image_alt": ".photon"
+    },
+    "projects/vim": {
+      "id": "projects/vim",
+      "docname": "projects/vim",
+      "type": "article",
+      "title": ".vim",
+      "url": "https://photon-platform.github.io/photon-platform.github.io/projects/vim.html",
+      "description": "Configurations and plugins for the Vim text editor.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png",
+      "image_alt": ".vim"
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "todos",
+      "url": "https://photon-platform.github.io/photon-platform.github.io/todos/",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png",
+      "image_alt": "todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "article",
+      "title": "usage",
+      "url": "https://photon-platform.github.io/photon-platform.github.io/usage/",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/photon-platform.github.io/_static/logo.png",
+      "image_alt": "usage"
+    }
+  },
+  "labels": {
+    "about": "about"
+  }
+}
