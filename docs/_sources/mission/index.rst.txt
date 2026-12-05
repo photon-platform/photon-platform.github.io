@@ -27,5 +27,5 @@ PHOTON platform serves as shared infrastructure across all five peer organizatio
 - `GEOMETOR <https://geometor.com>`_ — *Exploring the architecture of all that is*
 - **PHOTON platform** — *Tools for gathering, curating, publishing, and broadcasting knowledge*
 - `phi ARCHITECT <https://phiarchitect.com>`_ — *Architectural anchors, measured reconstructions, and broadcast worlds*
-- `phi-WORKS <https://github.com/phi-WORKS>`_ — *3D CAD/BIM, DIY fabrication, and habitat operations*
+- `phi-WORKS <https://phi-works.github.io>`_ — *3D CAD/BIM, DIY fabrication, and habitat operations*
 - `HARMONIC resonance <https://harmonic-resonance.github.io>`_ — *Musicology, tuning lattices, groove mechanics, and MIDI tooling*
