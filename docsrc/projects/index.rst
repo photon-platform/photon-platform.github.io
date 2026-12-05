@@ -1,19 +1,15 @@
 :navigation: header
 :order: 2
 :nav_title: Projects
-:description: Live federated directory of PHOTON Platform tools, publishing engines, and archival hypertext editions.
+:description: Searchable directory of PHOTON platform tools, hypertext archives, information orders, and deployment infrastructure.
 
+========
 Projects
 ========
 
-.. summary::
+.. rubric:: Searchable Directory of PHOTON Tools, Archives & Infrastructure
 
-   The PHOTON Platform is organized around modular Python repositories for gathering,
-   processing, and publishing information. Cards below are pulled live from each
-   repository's ``cards.json`` via Intersphinx.
-
-Platform Tools & Archival Editions
-----------------------------------
+Explore all **11 PHOTON platform repositories** — combining live federated cards pulled directly from sister ``cards.json`` manifests with infrastructure dossiers. Filter by **kind** or **topic**, search by title or description, and switch between card, banner, or list views.
 
 .. collection::
    :template: collection/directory.html
@@ -21,17 +17,12 @@ Platform Tools & Archival Editions
 
    publish:index
    clerk:index
-   formulator:index
+   studio
    capture:index
+   formulator:index
    engelbart:index
    nelson:index
-
-Legacy Notes
-------------
-
-.. toctree::
-   :maxdepth: 1
-
+   orders:index
    photon
-   vim
-   logger
+   nvim
+   action-deploy

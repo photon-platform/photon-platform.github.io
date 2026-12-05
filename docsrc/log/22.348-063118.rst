@@ -1,8 +1,12 @@
+:type: log
+:date: 22.348-063118
+:author: phi ARCHITECT
+:categories: status
+:tags: photon, launch
+:description: Inaugural log entry establishing the PHOTON platform portal.
+
+==============================
 Welcome to the PHOTON platform
 ==============================
 
-.. post::  22.348-063118
-   :tags: 
-   :category: STATUS
-
-this is the first log entry for photon-platform.github.io
+This is the inaugural log entry establishing ``photon-platform.github.io`` as the central workshop portal for PHOTON tools.
