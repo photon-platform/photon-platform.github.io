@@ -1,15 +1,28 @@
+:navigation: header
+:order: 2
+:nav_title: Projects
+:description: Searchable directory of PHOTON platform tools, hypertext archives, information orders, and deployment infrastructure.
+
+========
 Projects
 ========
 
-The PHOTON platform is organized around numerous repositories that contain the
-code, configurations and documentation for the system.
+.. rubric:: Searchable Directory of PHOTON Tools, Archives & Infrastructure
 
-.. contents::
-   :local:
-   :backlinks: none
+Explore all **11 PHOTON platform repositories** — combining live federated cards pulled directly from sister ``cards.json`` manifests with infrastructure dossiers. Filter by **kind** or **topic**, search by title or description, and switch between card, banner, or list views.
 
-.. include:: photon.rst
+.. collection::
+   :template: collection/directory.html
+   :sort: title
 
-.. include:: vim.rst
-   
-.. include:: logger.rst
+   publish:index
+   clerk:index
+   studio
+   capture:index
+   formulator:index
+   engelbart:index
+   nelson:index
+   orders:index
+   photon
+   nvim
+   action-deploy

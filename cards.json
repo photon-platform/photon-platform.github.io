@@ -1,0 +1,247 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "photon-platform",
+    "org_name": "PHOTON",
+    "repo": "photon-platform.github.io",
+    "repo_name": "photon-platform",
+    "title": "PHOTON platform",
+    "base_url": "https://photon-platform.github.io",
+    "github_url": "https://github.com/photon-platform/photon-platform.github.io",
+    "emblem": "https://photon-platform.github.io/_static/logo.png"
+  },
+  "cards": {
+    "about": {
+      "id": "about",
+      "docname": "about",
+      "type": "article",
+      "title": "About",
+      "url": "https://photon-platform.github.io/about.html",
+      "kicker": "PHOTON platform • photon-platform",
+      "description": "About the PHOTON platform and its role in the phi ARCHITECT workshop.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/_static/logo.png",
+      "image_alt": "About",
+      "labels": [
+        "about"
+      ]
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "article",
+      "title": "Connect",
+      "url": "https://photon-platform.github.io/connect.html",
+      "kicker": "PHOTON platform • photon-platform",
+      "description": "Links, repositories, and peer organizations across the PHOTON platform and phi ARCHITECT ecosystem.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/_static/logo.png",
+      "image_alt": "Connect"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "PHOTON platform",
+      "url": "https://photon-platform.github.io/",
+      "kicker": "PHOTON platform • photon-platform",
+      "description": "Central portal of the PHOTON platform — open-source tools for gathering, curating, publishing, and broadcasting knowledge alongside hypertext pioneer archives and information orders.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/_static/logo.png",
+      "image_alt": "PHOTON platform"
+    },
+    "log/22.348-063118": {
+      "id": "log/22.348-063118",
+      "docname": "log/22.348-063118",
+      "type": "log",
+      "title": "Welcome to the PHOTON platform",
+      "url": "https://photon-platform.github.io/log/22.348-063118.html",
+      "kicker": "PHOTON platform • photon-platform",
+      "description": "Inaugural log entry establishing the PHOTON platform portal.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/_static/logo.png",
+      "image_alt": "Welcome to the PHOTON platform",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "22.348-063118",
+        "tags": [
+          "photon",
+          "launch"
+        ],
+        "categories": [
+          "status"
+        ]
+      }
+    },
+    "log/26.339-080500/index": {
+      "id": "log/26.339-080500/index",
+      "docname": "log/26.339-080500/index",
+      "type": "log",
+      "title": "Modernizing the PHOTON Portal & Integrating Information Orders",
+      "url": "https://photon-platform.github.io/log/26.339-080500/",
+      "kicker": "PHOTON platform • photon-platform",
+      "description": "Upgrading photon-platform.github.io and the PHOTON GitHub profile to the Foundation collection-directory layout, integrating studio and photon-platform/orders alongside live federated sister cards.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/_static/logo.png",
+      "image_alt": "Modernizing the PHOTON Portal & Integrating Information Orders",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.339-080500",
+        "tags": [
+          "photon",
+          "publish",
+          "orders",
+          "studio",
+          "foundation"
+        ],
+        "categories": [
+          "release",
+          "portal"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://photon-platform.github.io/log/",
+      "kicker": "PHOTON platform • photon-platform",
+      "description": "Chronological development log of the PHOTON platform.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/_static/logo.png",
+      "image_alt": "Log"
+    },
+    "mission/index": {
+      "id": "mission/index",
+      "docname": "mission/index",
+      "type": "article",
+      "title": "Mission",
+      "url": "https://photon-platform.github.io/mission/",
+      "kicker": "PHOTON platform • photon-platform",
+      "description": "Mission and architecture of the PHOTON platform — gathering, curating, publishing, and broadcasting structured knowledge across the phi ARCHITECT ecosystem.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/_static/logo.png",
+      "image_alt": "Mission"
+    },
+    "projects/action-deploy": {
+      "id": "projects/action-deploy",
+      "docname": "projects/action-deploy",
+      "type": "project",
+      "title": "action-deploy-sphinx-gh-pages",
+      "url": "https://photon-platform.github.io/projects/action-deploy.html",
+      "subtitle": "Reusable GitHub Action deploying PHOTON publish Sphinx sites to GitHub Pages",
+      "kicker": "PHOTON platform • photon-platform",
+      "hero_kicker": "PHOTON • action-deploy-sphinx-gh-pages",
+      "description": "Reusable GitHub Action (@v20) installing PHOTON publish on Python 3.13 and deploying compiled Sphinx sites and Digital Scriptorium codices directly to GitHub Pages.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/_static/logo.png",
+      "image": "https://photon-platform.github.io/_static/logo.png",
+      "image_alt": "action-deploy-sphinx-gh-pages",
+      "facets": {
+        "github_url": "https://github.com/photon-platform/action-deploy-sphinx-gh-pages",
+        "kinds": [
+          "Infrastructure"
+        ],
+        "topics": [
+          "Publishing",
+          "Sphinx",
+          "CI / CD"
+        ]
+      }
+    },
+    "projects/index": {
+      "id": "projects/index",
+      "docname": "projects/index",
+      "type": "article",
+      "title": "Projects",
+      "url": "https://photon-platform.github.io/projects/",
+      "kicker": "PHOTON platform • photon-platform",
+      "description": "Searchable directory of PHOTON platform tools, hypertext archives, information orders, and deployment infrastructure.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/_static/logo.png",
+      "image_alt": "Projects"
+    },
+    "projects/nvim": {
+      "id": "projects/nvim",
+      "docname": "projects/nvim",
+      "type": "project",
+      "title": "nvim",
+      "url": "https://photon-platform.github.io/projects/nvim.html",
+      "subtitle": "Neovim editorial, Python, and reStructuredText authoring workspace",
+      "kicker": "PHOTON platform • photon-platform",
+      "hero_kicker": "PHOTON • nvim",
+      "description": "Curated Neovim configuration tuned for structured reStructuredText authoring, Python 3.13 development, Sphinx Book Codices, and rapid terminal workflows.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/_static/logo.png",
+      "image": "https://photon-platform.github.io/_static/logo.png",
+      "image_alt": "nvim",
+      "facets": {
+        "github_url": "https://github.com/photon-platform/nvim",
+        "kinds": [
+          "Infrastructure"
+        ],
+        "topics": [
+          "Editor",
+          "Dotfiles",
+          "Linux"
+        ]
+      }
+    },
+    "projects/photon": {
+      "id": "projects/photon",
+      "docname": "projects/photon",
+      "type": "project",
+      "title": ".photon",
+      "url": "https://photon-platform.github.io/projects/photon.html",
+      "subtitle": "Linux bootstrap scripts, dotfiles, shell functions, and Python 3.13 uv setup",
+      "kicker": "PHOTON platform • photon-platform",
+      "hero_kicker": "PHOTON • .photon",
+      "description": "Foundational Linux workstation bootstrap, dotfiles, shell aliases, and the authoritative Python 3.13 uv tool initialization script (init/python.sh) powering the entire workspace.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/_static/logo.png",
+      "image": "https://photon-platform.github.io/_static/logo.png",
+      "image_alt": ".photon",
+      "facets": {
+        "github_url": "https://github.com/photon-platform/.photon",
+        "kinds": [
+          "Infrastructure"
+        ],
+        "topics": [
+          "Dotfiles",
+          "Python",
+          "Linux"
+        ]
+      }
+    },
+    "projects/studio": {
+      "id": "projects/studio",
+      "docname": "projects/studio",
+      "type": "project",
+      "title": "studio",
+      "url": "https://photon-platform.github.io/projects/studio.html",
+      "subtitle": "3-phase QHD media production, Rclone archiving, and YouTube broadcast pipeline",
+      "kicker": "PHOTON platform • photon-platform",
+      "hero_kicker": "PHOTON • studio",
+      "description": "Unified 3-phase media pipeline orchestrating scripted narration, native 2560x1440 QHD & 1080x1920 vertical Shorts rendering, 3-tier Rclone archiving, and YouTube publishing.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/_static/logo.png",
+      "image": "https://photon-platform.github.io/_static/logo.png",
+      "image_alt": "studio",
+      "facets": {
+        "github_url": "https://github.com/photon-platform/studio",
+        "kinds": [
+          "Core Tools"
+        ],
+        "topics": [
+          "Media",
+          "Broadcast",
+          "CLI / TUI"
+        ]
+      }
+    }
+  },
+  "labels": {
+    "about": "about"
+  }
+}
